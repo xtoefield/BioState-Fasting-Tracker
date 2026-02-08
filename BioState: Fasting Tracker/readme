@@ -1,0 +1,77 @@
+# BioState: Fasting Tracker
+
+**BioState** is a native iOS fasting tracker built with SwiftUI. Unlike standard timers, BioState focuses on the *biological* impact of fasting, visualizing metabolic stages (Ketosis, Autophagy, etc.) in real-time.
+
+It features a privacy-first architecture (no servers), Live Activities for the Lock Screen, and a "Time Machine" feature to adjust fasts retroactively.
+
+---
+
+## 📱 Key Features
+
+### 🧬 Metabolic Timeline
+* **Beyond the Timer:** Visually tracks your body's transition through 5 biological stages:
+    * *Anabolic State (0-4h)*
+    * *Catabolic State (4-16h)*
+    * *Ketosis (16-24h)*
+    * *Autophagy (24-72h)*
+    * *Deep Reset (72h+)*
+* **Active Highlighting:** The current metabolic stage glows on the dashboard.
+
+### ⏱️ Smart Timer
+* **Dual Modes:** Supports both **Water Fasting** (Blue theme) and **Dry Fasting** (Orange theme).
+* **"Time Machine" Editing:** Forgot to start the timer? Users can retrospectively edit their start time, instantly updating the metabolic status and alerts.
+* **Smart Notifications:** Proactive alerts when users hit key milestones (e.g., *"16 Hours: Ketosis Activated"*).
+
+### 🏝️ Live Activities & Widgets
+* **Lock Screen Support:** View your fasting progress without unlocking your phone.
+* **Dynamic Island:** Native support for iPhone 14 Pro/15/16, showing the timer and fast type in the "pill" area.
+
+### 📊 History & Mood Tracking
+* **Fast Log:** Automatically saves completed fasts to a local history list.
+* **Mood Check-in:** Users rate their fast upon completion (🔥 Great, 😐 Okay, 😫 Hard).
+* **Discard Option:** Ability to discard accidental fasts without polluting the history.
+
+---
+
+## 🛠 Tech Stack
+
+* **Language:** Swift 5
+* **Framework:** SwiftUI
+* **Extensions:** WidgetKit, ActivityKit (Live Activities)
+* **Storage:** UserDefaults (Local persistence)
+* **Architecture:** MVVM (Model-View-ViewModel)
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+* Xcode 15.0 or later
+* iOS 16.2+ (for Live Activity support)
+
+### Installation
+1.  Clone the repository.
+2.  Open `BioState.xcodeproj` in Xcode.
+3.  **Important:** Verify the Bundle Identifiers.
+    * Main App Target: `[Your-ID].BioState`
+    * Widget Target: `[Your-ID].BioState.BioStateWidget`
+4.  Run on Simulator or Device.
+
+*Note: To see Live Activities on the Simulator, you must lock the screen or check the Notification Center.*
+
+---
+
+## 🗺️ Roadmap & Future Features
+
+We are actively working on making BioState the most comprehensive health tool on the market. Upcoming features include:
+
+- [ ] **Apple Health Sync (v2.0):** Two-way sync with HealthKit to read and log user weight directly from the app.
+- [ ] **Hydration Tracker:** Log water intake during fasts.
+- [ ] **Cloud Sync:** iCloud backup for fasting history.
+- [ ] **Extended Stats:** Charts showing longest streak, total hours fasted, and average mood.
+
+---
+
+## 📄 License
+
+This project is intended for educational and portfolio purposes.

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BioState: Fasting Tracker</title>
+    <style>
+        :root {
+            --primary-color: #007AFF;
+            --bg-color: #000000;
+            --text-color: #ffffff;
+            --secondary-text: #86868b;
+            --card-bg: #1c1c1e;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            text-align: center;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+        .hero {
+            margin-bottom: 80px;
+        }
+        .app-icon {
+            width: 140px;
+            height: 140px;
+            border-radius: 32px;
+            box-shadow: 0 4px 20px rgba(0,122,255,0.3);
+            margin-bottom: 30px;
+            object-fit: cover;
+        }
+        h1 { 
+            font-size: 3.5rem; 
+            margin: 0 0 10px 0; 
+            font-weight: 700; 
+            letter-spacing: -0.02em;
+            background: linear-gradient(135deg, #fff 0%, #a1a1a6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        h2 { 
+            font-size: 1.5rem; 
+            color: var(--secondary-text); 
+            font-weight: 400; 
+            max-width: 600px; 
+            margin: 0 auto 40px auto; 
+            line-height: 1.4;
+        }
+        
+        .download-btn {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: #fff;
+            padding: 16px 32px;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.2s ease;
+            box-shadow: 0 4px 15px rgba(0,122,255,0.4);
+        }
+        .download-btn:hover { 
+            transform: scale(1.05); 
+            box-shadow: 0 6px 20px rgba(0,122,255,0.6);
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin: 60px 0;
+            text-align: left;
+        }
+        .feature-card {
+            background: var(--card-bg);
+            padding: 35px;
+            border-radius: 24px;
+            transition: transform 0.2s;
+            border: 1px solid #333;
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+            border-color: #555;
+        }
+        .feature-icon { font-size: 2.5rem; margin-bottom: 20px; }
+        .feature-title { font-weight: 700; margin-bottom: 10px; font-size: 1.3rem; color: #fff; }
+        .feature-desc { color: var(--secondary-text); line-height: 1.6; font-size: 1rem; }
+
+        .highlight { color: var(--primary-color); }
+
+        footer {
+            margin-top: 100px;
+            padding-top: 40px;
+            border-top: 1px solid #333;
+            font-size: 0.9rem;
+            color: var(--secondary-text);
+        }
+        footer a { color: var(--primary-color); text-decoration: none; margin: 0 15px; }
+        footer a:hover { text-decoration: underline; }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 2.5rem; }
+            .grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="hero">
+        <img src="icon.png" alt="BioState Icon" class="app-icon">
+        
+        <h1>BioState</h1>
+        <h2>Track your fasts, understand your biology, and document your journey.</h2>
+
+        <a href="https://apps.apple.com/app/id6757971507" class="download-btn">Download on the App Store</a>
+    </div>
+
+    <div class="grid">
+        <div class="feature-card">
+            <div class="feature-icon">🧬</div>
+            <div class="feature-title">Metabolic Timeline</div>
+            <div class="feature-desc">Don't just track time. See exactly when your body enters <span class="highlight">Ketosis</span>, <span class="highlight">Autophagy</span>, and Deep Reset modes. Know what's happening inside.</div>
+        </div>
+        
+        <div class="feature-card">
+            <div class="feature-icon">📊</div>
+            <div class="feature-title">Smart History & Stats</div>
+            <div class="feature-desc">Visualize your progress with calculated <span class="highlight">Average Fast</span> times. Filter by date range to see how you performed this week, month, or year.</div>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">📝</div>
+            <div class="feature-title">Document Your Journey</div>
+            <div class="feature-desc">Log your mood (🔥 Great, 😐 Okay, 😫 Hard) and add <span class="highlight">personal notes</span> to every fast. Learn what works best for your body.</div>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">⏱️</div>
+            <div class="feature-title">Flexible & Forgiving</div>
+            <div class="feature-desc">Forgot to hit start? Use the <strong>Time Machine</strong> to retroactively edit your start time. Supports both Water and Dry fasting modes.</div>
+        </div>
+        
+        <div class="feature-card">
+            <div class="feature-icon">🏝️</div>
+            <div class="feature-title">Live Activities</div>
+            <div class="feature-desc">Check your fasting stage and remaining time directly from your <strong>Lock Screen</strong> and Dynamic Island. No need to unlock your phone.</div>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">🔒</div>
+            <div class="feature-title">Privacy First</div>
+            <div class="feature-desc">Your health data is personal. BioState stores everything <strong>locally on your device</strong>. No accounts, no servers, no tracking.</div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 BioState. Built for your health.</p>
+        <br>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="mailto:support@biostateapp.com">Support</a>
+    </footer>
+</div>
+
+</body>
+</html>
