@@ -1,0 +1,155 @@
+/* ============================================
+   BioState: Fasting Tracker
+   Localizable.strings (Spanish — es)
+   ============================================ */
+
+// MARK: - Tab Bar
+"tab_timer"       = "Temporizador";
+"tab_hydration"   = "Hidratación";
+"tab_faq"         = "Preguntas";
+
+// MARK: - Main Timer View
+"biostate_active"      = "BIOSTATE ACTIVO";
+"mode_label"           = "Modo: %@";
+"water_fast"           = "Ayuno con Agua";
+"dry_fast"             = "Ayuno Seco";
+"time_elapsed"         = "Tiempo Transcurrido";
+"ready"                = "Listo";
+"begin_fast"           = "Comenzar Ayuno";
+"end_fast"             = "Terminar Ayuno";
+"started_label"        = "Inicio: %@";
+"metabolic_timeline"   = "Línea Metabólica";
+"get_pro"              = "OBTENER PRO";
+"pro_user"             = "USUARIO PRO";
+"active_now"           = "Activo Ahora";
+"completed"            = "Completado";
+"in_hours"             = "En %d hrs";
+"starts_at_hour"       = "Empieza en la Hora %d";
+"duration_hours"       = "%dh Duración";
+"current_state"        = "ESTADO ACTUAL";
+
+// MARK: - Edit Start Time Sheet
+"edit_start_time"  = "Editar Hora de Inicio";
+"start_time_label" = "Hora de Inicio";
+"update_time"      = "Actualizar Hora";
+"cancel"           = "Cancelar";
+
+// MARK: - End Fast / Save Sheet
+"fast_complete"    = "Ayuno Completado";
+"how_do_you_feel"  = "¿Cómo te sientes?";
+"add_notes"        = "Agregar notas opcionales...";
+"save_to_history"  = "Guardar en Historial";
+"discard_fast"     = "Descartar Ayuno";
+
+// MARK: - History View
+"history_title"    = "Historial";
+"average_fast"     = "Ayuno Promedio";
+"all_time"         = "Todo el Tiempo";
+"filter_dates"     = "Filtrar Fechas";
+"start_label"      = "Inicio";
+"end_label"        = "Fin";
+"apply_filter"     = "Aplicar Filtro";
+"reset"            = "Restablecer";
+"done"             = "Listo";
+"no_fasts_yet"     = "Todavía no hay ayunos completados.";
+"water_fast_label" = "Ayuno con Agua";
+"dry_fast_label"   = "Ayuno Seco";
+
+// MARK: - Paywall View
+"unlock_pro"         = "Desbloquear BioState Pro";
+"one_time_purchase"  = "Compra única. Acceso de por vida.";
+"lock_screen_widgets"= "Widgets en Pantalla de Bloqueo";
+"live_activities"    = "Actividades en Vivo";
+"unlimited_history"  = "Historial Ilimitado";
+"support_indie"      = "Apoya el Desarrollo Independiente";
+"unlock_forever"     = "Desbloquear para Siempre";
+"loading_price"      = "Cargando precio...";
+"restore_purchases"  = "Restaurar Compras";
+
+// MARK: - Hydration View
+"quick_add"         = "Agregar Rápido";
+"custom_amount"     = "Cantidad personalizada...";
+"edit_goal"         = "Meta Diaria";
+"todays_log"        = "Registro de Hoy";
+"no_entries_today"  = "Aún no hay registros hoy.\nToca un botón rápido para registrar tu primera bebida.";
+"set_daily_goal"    = "Establecer Meta Diaria";
+"goal_hint_ml"      = "Recomendado: 2.000 – 3.000 ml por día";
+"goal_hint_oz"      = "Recomendado: 68 – 100 oz por día";
+"save_goal"         = "Guardar Meta";
+"goal_reached"      = "¡Meta diaria alcanzada! 🎉";
+
+// MARK: - FAQ View
+"faq_search"        = "Buscar preguntas...";
+"faq_disclaimer"    = "Esta información es solo para fines educativos. Consulta siempre a un profesional de la salud antes de comenzar un nuevo protocolo de ayuno.";
+
+// FAQ Categories
+"faq_cat_basics"    = "Conceptos Básicos del Ayuno";
+"faq_cat_stages"    = "Etapas Metabólicas";
+"faq_cat_mind"      = "Mente y Salud Mental";
+"faq_cat_body"      = "Cuerpo y Salud Física";
+"faq_cat_tips"      = "Consejos y Mejores Prácticas";
+
+// FAQ — Basics
+"faq_q_what_is_fasting" = "¿Qué es el ayuno intermitente?";
+"faq_a_what_is_fasting" = "El ayuno intermitente (AI) es un patrón alimentario que alterna entre períodos de ayuno y alimentación. A diferencia de las dietas tradicionales, se enfoca en cuándo comes, no en qué comes. Los protocolos más populares incluyen 16:8 (16 horas de ayuno, ventana de 8 horas), 18:6 y ayunos extendidos de 24 a 72+ horas.";
+
+"faq_q_water_vs_dry" = "¿Cuál es la diferencia entre el ayuno con agua y el ayuno seco?";
+"faq_a_water_vs_dry" = "El ayuno con agua permite consumir agua, café negro e infusiones, manteniéndote hidratado. El ayuno seco significa abstenerse de todo alimento y líquido. El ayuno seco es significativamente más intenso y acelera ciertos procesos biológicos, pero conlleva mayores riesgos. Los principiantes siempre deben comenzar con el ayuno con agua.";
+
+"faq_q_who_should_not" = "¿Quién no debería ayunar?";
+"faq_a_who_should_not" = "El ayuno no se recomienda para mujeres embarazadas o en período de lactancia, niños o adolescentes, personas con historial de trastornos alimentarios, individuos con diabetes tipo 1 u otras condiciones metabólicas, ni para quienes toman medicamentos que requieren ingesta de alimentos. Consulta siempre a tu médico si tienes alguna afección médica.";
+
+"faq_q_break_fast" = "¿Cómo debo romper un ayuno prolongado?";
+"faq_a_break_fast" = "Después de un ayuno extendido (24+ horas), vuelve a comer de forma gradual. Comienza con pequeñas cantidades de alimentos fáciles de digerir: caldo de huesos, jugo diluido o frutas blandas. Evita comidas grandes, pesadas o procesadas inmediatamente después del ayuno, ya que pueden causar malestar digestivo.";
+
+// FAQ — Metabolic Stages
+"faq_q_anabolic" = "¿Qué ocurre en el Estado Anabólico (0–4 horas)?";
+"faq_a_anabolic" = "Tu cuerpo está digiriendo activamente tu última comida. Los niveles de insulina están elevados para controlar el azúcar en sangre, y los nutrientes se están absorbiendo y almacenando. La energía es abundante y el cuerpo está en modo 'construcción', de ahí el término 'anabólico'. La quema de grasa es mínima en esta fase.";
+
+"faq_q_catabolic" = "¿Qué ocurre en el Estado Catabólico (4–16 horas)?";
+"faq_a_catabolic" = "La glucosa en sangre y los niveles de insulina bajan al completarse la digestión. Tu cuerpo pasa de almacenar energía a movilizarla, descomponiendo el glucógeno del hígado y los músculos como combustible. En esta fase el hambre suele ser más intensa. El cuerpo está dejando de depender de la energía alimentaria.";
+
+"faq_q_ketosis" = "¿Qué ocurre durante la Cetosis (16–24 horas)?";
+"faq_a_ketosis" = "Con las reservas de glucógeno agotadas, el hígado comienza a convertir la grasa almacenada en cuerpos cetónicos, una fuente de combustible alternativa para el cerebro y el cuerpo. Este estado metabólico se llama cetosis. Muchas personas experimentan mayor claridad mental, menos hambre y energía estable en esta fase. Es el objetivo principal de la mayoría de los protocolos de ayuno intermitente.";
+
+"faq_q_autophagy" = "¿Qué es la Autofagia (24–72 horas)?";
+"faq_a_autophagy" = "La autofagia (del griego 'comerse a sí mismo') es un proceso de limpieza celular en el que tu cuerpo identifica y recicla proteínas dañadas y componentes celulares disfuncionales. Este proceso está fuertemente asociado con efectos antienvejecimiento, reducción de la inflamación y prevención de enfermedades. El Premio Nobel de Fisiología 2016 fue otorgado por investigaciones sobre este mecanismo.";
+
+"faq_q_deep_reset" = "¿Qué ocurre en el Reinicio Profundo (72+ horas)?";
+"faq_a_deep_reset" = "El ayuno extendido más allá de las 72 horas desencadena una regeneración significativa del sistema inmunológico. La producción de células madre aumenta y el cuerpo reemplaza células inmunes envejecidas por nuevas. Los niveles de Hormona de Crecimiento Humano (HGH) pueden dispararse de forma drástica. Esta es la fase más poderosa pero también la de mayor riesgo. Se recomienda firmemente la supervisión médica para ayunos de esta duración.";
+
+// FAQ — Mind
+"faq_q_mental_clarity" = "¿Por qué las personas reportan claridad mental durante el ayuno?";
+"faq_a_mental_clarity" = "Cuando el cerebro cambia a los cuerpos cetónicos como combustible principal, muchas personas experimentan una energía mental 'limpia', distinta al pensamiento impulsado por glucosa. Las cetonas son una fuente de combustible muy eficiente. Además, el ayuno reduce los picos de insulina que pueden causar niebla mental. Los estudios sugieren que la cetosis puede tener beneficios neuroprotectores.";
+
+"faq_q_mood" = "¿Afecta el ayuno al estado de ánimo?";
+"faq_a_mood" = "El ayuno tiene un efecto complejo sobre el estado de ánimo. En las primeras etapas (horas 4–12), el hambre y la bajada de azúcar pueden causar irritabilidad. Sin embargo, una vez alcanzada la cetosis, muchas personas reportan mejor ánimo, menos ansiedad e incluso leve euforia, posiblemente debido al aumento de norepinefrina y BDNF (factor neurotrófico derivado del cerebro).";
+
+"faq_q_focus" = "¿Puede el ayuno mejorar la concentración y la productividad?";
+"faq_a_focus" = "Muchos practicantes e investigadores reportan que el ayuno mejora la concentración al eliminar la carga cognitiva y el letargo poscomida asociados a la digestión. Evolutivamente, nuestro cerebro puede estar 'diseñado' para ser más agudo cuando la comida escasea. El ayuno moderado (16–24h) parece ser óptimo para el rendimiento cognitivo de la mayoría de las personas.";
+
+// FAQ — Body
+"faq_q_weight_loss" = "¿Es el ayuno una herramienta eficaz para perder peso?";
+"faq_a_weight_loss" = "Sí, cuando se practica de forma constante. El ayuno crea un déficit calórico y entrena al cuerpo para quemar grasa como combustible de manera eficiente. Las investigaciones muestran que el ayuno intermitente puede ser tan efectivo como la restricción calórica continua para perder peso, con posibles ventajas en la preservación de masa muscular y la mejora de marcadores metabólicos.";
+
+"faq_q_muscle_loss" = "¿Perderé masa muscular durante el ayuno?";
+"faq_a_muscle_loss" = "Los ayunos a corto plazo (menos de 24 horas) tienen un impacto mínimo en la masa muscular. El cuerpo prefiere quemar grasa antes que proteínas durante el ayuno. El aumento de la Hormona de Crecimiento Humano (HGH) durante el ayuno protege activamente el músculo. Para ayunos más largos, una ingesta adecuada de proteínas y el entrenamiento de resistencia son las mejores estrategias para preservar el músculo.";
+
+"faq_q_immune" = "¿Cómo afecta el ayuno al sistema inmunológico?";
+"faq_a_immune" = "Los ayunos cortos (16–24h) pueden reducir la inflamación al disminuir marcadores proinflamatorios. Los ayunos extendidos (72h+) pueden desencadenar la regeneración de células inmunes basada en células madre, dando esencialmente un 'reinicio' al sistema inmunológico. Esto ha mostrado resultados prometedores para apoyar la recuperación después de quimioterapia y en condiciones autoinmunes.";
+
+"faq_q_longevity" = "¿Promueve realmente el ayuno la longevidad?";
+"faq_a_longevity" = "Los estudios en animales muestran consistentemente que la restricción calórica y el ayuno prolongan la vida. En humanos, los mecanismos son convincentes: la autofagia elimina el daño celular, los niveles reducidos de insulina disminuyen el riesgo de cáncer y las mejoras metabólicas reducen las enfermedades crónicas. Aunque los estudios de longevidad en humanos continúan, la evidencia biológica de los efectos antienvejecimiento del ayuno es sólida.";
+
+// FAQ — Tips
+"faq_q_hunger" = "¿Cómo manejo el hambre durante un ayuno?";
+"faq_a_hunger" = "El hambre durante el ayuno es en gran medida hormonal, impulsada por la grelina, que sigue un patrón y típicamente disminuye por sí sola. Mantenerse hidratado es la herramienta más eficaz. El café negro y las infusiones pueden suprimir el hambre de forma significativa. Mantenerse ocupado y cambiar tu mentalidad de 'no puedo comer' a 'estoy eligiendo no comer ahora' también marca una gran diferencia.";
+
+"faq_q_electrolytes" = "¿Debo tomar electrolitos durante el ayuno?";
+"faq_a_electrolytes" = "Para ayunos de más de 24 horas, la suplementación de electrolitos se vuelve importante. Cuando la insulina baja, los riñones excretan más sodio, arrastrando otros electrolitos consigo. Los suplementos más comunes incluyen sodio (una pizca de sal en agua), potasio y magnesio. Evita las bebidas comerciales de electrolitos con azúcar. Para ayunos de solo agua de menos de 24h, el agua sola suele ser suficiente.";
+
+"faq_q_exercise" = "¿Puedo hacer ejercicio mientras ayuno?";
+"faq_a_exercise" = "El ejercicio de intensidad ligera a moderada (caminar, yoga, cardio ligero) generalmente se tolera bien durante ayunos más cortos y puede profundizar la cetosis. El entrenamiento de alta intensidad o de fuerza es mejor programarlo cerca del final de la ventana de alimentación o con combustible adecuado. Escucha a tu cuerpo: el mareo o la debilidad durante el ejercicio en ayuno son señales para detenerte.";
+
+"faq_q_sleep" = "¿Cómo interactúa el ayuno con el sueño?";
+"faq_a_sleep" = "Muchas personas encuentran que terminar la última comida 3–4 horas antes de dormir mejora la calidad del sueño al evitar el trabajo metabólico de la digestión. El ayuno puede aumentar la norepinefrina, lo que puede causar un sueño más ligero en algunas personas durante la fase de adaptación. Una vez adaptados, la mayoría reporta un sueño más profundo y reparador.";

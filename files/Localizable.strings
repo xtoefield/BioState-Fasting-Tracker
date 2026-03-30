@@ -1,0 +1,155 @@
+/* ============================================
+   BioState: Fasting Tracker
+   Localizable.strings (English)
+   ============================================ */
+
+// MARK: - Tab Bar
+"tab_timer"       = "Timer";
+"tab_hydration"   = "Hydration";
+"tab_faq"         = "FAQ";
+
+// MARK: - Main Timer View
+"biostate_active"      = "BIOSTATE ACTIVE";
+"mode_label"           = "Mode: %@";
+"water_fast"           = "Water Fast";
+"dry_fast"             = "Dry Fast";
+"time_elapsed"         = "Time Elapsed";
+"ready"                = "Ready";
+"begin_fast"           = "Begin Fast";
+"end_fast"             = "End Fast";
+"started_label"        = "Started: %@";
+"metabolic_timeline"   = "Metabolic Timeline";
+"get_pro"              = "GET PRO";
+"pro_user"             = "PRO USER";
+"active_now"           = "Active Now";
+"completed"            = "Completed";
+"in_hours"             = "In %d hrs";
+"starts_at_hour"       = "Starts at Hour %d";
+"duration_hours"       = "%dh Duration";
+"current_state"        = "CURRENT STATE";
+
+// MARK: - Edit Start Time Sheet
+"edit_start_time"  = "Edit Start Time";
+"start_time_label" = "Start Time";
+"update_time"      = "Update Time";
+"cancel"           = "Cancel";
+
+// MARK: - End Fast / Save Sheet
+"fast_complete"    = "Fast Complete";
+"how_do_you_feel"  = "How do you feel?";
+"add_notes"        = "Add optional notes...";
+"save_to_history"  = "Save to History";
+"discard_fast"     = "Discard Fast";
+
+// MARK: - History View
+"history_title"    = "History";
+"average_fast"     = "Average Fast";
+"all_time"         = "All Time";
+"filter_dates"     = "Filter Dates";
+"start_label"      = "Start";
+"end_label"        = "End";
+"apply_filter"     = "Apply Filter";
+"reset"            = "Reset";
+"done"             = "Done";
+"no_fasts_yet"     = "No fasts completed yet.";
+"water_fast_label" = "Water Fast";
+"dry_fast_label"   = "Dry Fast";
+
+// MARK: - Paywall View
+"unlock_pro"         = "Unlock BioState Pro";
+"one_time_purchase"  = "One-time purchase. Lifetime access.";
+"lock_screen_widgets"= "Lock Screen Widgets";
+"live_activities"    = "Live Activities";
+"unlimited_history"  = "Unlimited History";
+"support_indie"      = "Support Indie Development";
+"unlock_forever"     = "Unlock Forever";
+"loading_price"      = "Loading price...";
+"restore_purchases"  = "Restore Purchases";
+
+// MARK: - Hydration View
+"quick_add"         = "Quick Add";
+"custom_amount"     = "Custom amount...";
+"edit_goal"         = "Daily Goal";
+"todays_log"        = "Today's Log";
+"no_entries_today"  = "No entries yet today.\nTap a preset to log your first drink.";
+"set_daily_goal"    = "Set Daily Goal";
+"goal_hint_ml"      = "Recommended: 2,000 – 3,000 ml per day";
+"goal_hint_oz"      = "Recommended: 68 – 100 oz per day";
+"save_goal"         = "Save Goal";
+"goal_reached"      = "Daily goal reached! 🎉";
+
+// MARK: - FAQ View
+"faq_search"        = "Search questions...";
+"faq_disclaimer"    = "This information is for educational purposes only. Always consult a healthcare professional before starting a new fasting protocol.";
+
+// FAQ Categories
+"faq_cat_basics"    = "Fasting Basics";
+"faq_cat_stages"    = "Metabolic Stages";
+"faq_cat_mind"      = "Mind & Mental Health";
+"faq_cat_body"      = "Body & Physical Health";
+"faq_cat_tips"      = "Tips & Best Practices";
+
+// FAQ — Basics
+"faq_q_what_is_fasting" = "What is intermittent fasting?";
+"faq_a_what_is_fasting" = "Intermittent fasting (IF) is an eating pattern that cycles between periods of fasting and eating. Unlike traditional diets, it focuses on when you eat rather than what you eat. Popular protocols include 16:8 (16 hours fasting, 8-hour eating window), 18:6, and extended fasts of 24–72+ hours.";
+
+"faq_q_water_vs_dry" = "What's the difference between water fasting and dry fasting?";
+"faq_a_water_vs_dry" = "Water fasting allows consumption of water, black coffee, and plain tea — keeping you hydrated and making it more sustainable. Dry fasting means abstaining from all food and liquids. Dry fasting is significantly more intense, accelerates certain biological processes, but carries greater health risks. Beginners should always start with water fasting.";
+
+"faq_q_who_should_not" = "Who should not fast?";
+"faq_a_who_should_not" = "Fasting is not recommended for pregnant or breastfeeding women, children or teenagers, people with a history of eating disorders, individuals with type 1 diabetes or certain metabolic conditions, or anyone on medications requiring food intake. Always consult your doctor if you have any medical condition.";
+
+"faq_q_break_fast" = "How should I break a long fast?";
+"faq_a_break_fast" = "After an extended fast (24+ hours), ease back into eating gradually. Start with small amounts of easily digestible foods: bone broth, diluted juice, or soft fruits. Avoid large, heavy, or processed meals immediately after fasting, as this can cause digestive discomfort or 'refeeding syndrome' in extreme cases.";
+
+// FAQ — Metabolic Stages
+"faq_q_anabolic" = "What happens in the Anabolic State (0–4 hours)?";
+"faq_a_anabolic" = "Your body is actively digesting your last meal. Insulin levels are elevated to manage blood sugar, and nutrients are being absorbed and stored. Energy is plentiful and the body is in a 'building' mode — hence 'anabolic.' Fat burning is minimal during this phase.";
+
+"faq_q_catabolic" = "What happens in the Catabolic State (4–16 hours)?";
+"faq_a_catabolic" = "Blood glucose and insulin levels fall as digestion completes. Your body switches from storing energy to mobilizing it — breaking down glycogen (stored glucose) in the liver and muscles for fuel. This is when hunger typically peaks. The body is transitioning away from reliance on food energy.";
+
+"faq_q_ketosis" = "What happens during Ketosis (16–24 hours)?";
+"faq_a_ketosis" = "With glycogen stores depleted, your liver begins converting stored fat into ketone bodies — an alternative fuel source for the brain and body. This metabolic state is called ketosis. Many people experience improved mental clarity, reduced hunger, and steady energy during this phase. It is the primary goal of most intermittent fasting protocols.";
+
+"faq_q_autophagy" = "What is Autophagy (24–72 hours)?";
+"faq_a_autophagy" = "Autophagy (Greek for 'self-eating') is a cellular cleanup process where your body identifies and recycles damaged proteins and dysfunctional cellular components. This process is strongly associated with anti-aging effects, reduced inflammation, and disease prevention. The 2016 Nobel Prize in Physiology was awarded for research on this mechanism.";
+
+"faq_q_deep_reset" = "What happens in Deep Reset (72+ hours)?";
+"faq_a_deep_reset" = "Extended fasting beyond 72 hours triggers significant immune system regeneration. Stem cell production increases, and the body replaces aged immune cells with new ones. Human Growth Hormone (HGH) levels can surge dramatically. This is the most powerful phase but also carries the greatest risk. Medical supervision is strongly recommended for fasts of this length.";
+
+// FAQ — Mind
+"faq_q_mental_clarity" = "Why do people report mental clarity when fasting?";
+"faq_a_mental_clarity" = "When your brain switches to ketones as its primary fuel source, many people experience a 'clean' mental energy distinct from glucose-powered thinking. Ketones are a highly efficient fuel source. Additionally, fasting reduces insulin spikes that can cause brain fog. Studies suggest ketosis may have neuroprotective benefits and support brain health long-term.";
+
+"faq_q_mood" = "Does fasting affect mood?";
+"faq_a_mood" = "Fasting has a complex effect on mood. In the early stages (hours 4–12), hunger and blood sugar drops can cause irritability, often called 'hanger.' However, once ketosis is reached, many people report elevated mood, reduced anxiety, and even mild euphoria — possibly due to increased norepinephrine and BDNF (brain-derived neurotrophic factor) levels.";
+
+"faq_q_focus" = "Can fasting improve focus and productivity?";
+"faq_a_focus" = "Many practitioners and researchers report that fasting enhances focus by eliminating the cognitive load and post-meal sluggishness associated with digestion. Evolutionarily, our brains may be 'designed' to be sharper when food is scarce — hunting requires focus. Moderate fasting (16–24h) appears to be optimal for cognitive performance for most people.";
+
+// FAQ — Body
+"faq_q_weight_loss" = "Is fasting an effective weight loss tool?";
+"faq_a_weight_loss" = "Yes, when practiced consistently. Fasting creates a caloric deficit and trains your body to efficiently burn fat for fuel. Research shows intermittent fasting can be as effective as continuous calorie restriction for weight loss, with potential advantages in preserving muscle mass and improving metabolic markers like insulin sensitivity.";
+
+"faq_q_muscle_loss" = "Will I lose muscle mass while fasting?";
+"faq_a_muscle_loss" = "Short-term fasting (under 24 hours) has minimal impact on muscle mass. The body preferentially burns fat over protein during fasting. Human Growth Hormone (HGH) surges during fasting actively protect muscle. For longer fasts, adequate protein intake in eating windows and resistance training are the best strategies to preserve muscle.";
+
+"faq_q_immune" = "How does fasting affect the immune system?";
+"faq_a_immune" = "Short fasts (16–24h) can reduce inflammation by lowering pro-inflammatory markers. Extended fasting (72h+) can trigger stem cell-based regeneration of immune cells — essentially giving the immune system a 'reboot.' This has shown promise in research for supporting recovery after chemotherapy and in autoimmune conditions, though more research is ongoing.";
+
+"faq_q_longevity" = "Does fasting really promote longevity?";
+"faq_a_longevity" = "Animal studies consistently show caloric restriction and fasting extend lifespan. In humans, the mechanisms are compelling: autophagy removes cellular damage, reduced insulin levels lower cancer risk, and metabolic improvements reduce chronic disease. While human longevity studies are ongoing, the biological evidence for fasting's anti-aging effects is strong.";
+
+// FAQ — Tips
+"faq_q_hunger" = "How do I manage hunger during a fast?";
+"faq_a_hunger" = "Hunger during fasting is largely hormonal — driven by ghrelin, which follows a pattern and typically subsides on its own. Staying hydrated is the most effective tool. Black coffee and plain tea can suppress hunger significantly. Keeping busy and shifting your mindset from 'I can't eat' to 'I'm choosing not to eat right now' also makes a significant difference.";
+
+"faq_q_electrolytes" = "Should I take electrolytes while fasting?";
+"faq_a_electrolytes" = "For fasts beyond 24 hours, electrolyte supplementation becomes important. As insulin falls, the kidneys excrete more sodium, which pulls other electrolytes with it. Common supplements include sodium (a pinch of salt in water), potassium, and magnesium. Avoid commercial electrolyte drinks with sugar. For water-only fasts under 24h, plain water is typically sufficient.";
+
+"faq_q_exercise" = "Can I exercise while fasting?";
+"faq_a_exercise" = "Light to moderate exercise (walking, yoga, light cardio) is generally well-tolerated during shorter fasts and can deepen ketosis. High-intensity or heavy strength training is better scheduled near the end of your eating window or with adequate fuel. Listen to your body — dizziness or weakness during fasted exercise is a signal to stop and refuel.";
+
+"faq_q_sleep" = "How does fasting interact with sleep?";
+"faq_a_sleep" = "Many people find that finishing their last meal 3–4 hours before bed improves sleep quality by avoiding the metabolic work of digestion during sleep. Fasting can increase norepinephrine, which may cause lighter sleep in some people during the adaptation phase. Once adapted, most practitioners report deeper, more restorative sleep.";
