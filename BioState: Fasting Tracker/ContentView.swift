@@ -42,7 +42,7 @@ struct ContentView: View {
             // ── TAB 2: HYDRATION ──────────────────────────────
             // Pass fastingManager so the tab can show the active-fast card
             // and so saveFast() can snapshot hydration entries.
-            HydrationView(fastingManager: manager)
+            HydrationView(fastingManager: manager, isPro: storeManager.isPro)
                 .tabItem {
                     Label(NSLocalizedString("tab_hydration", comment: ""), systemImage: "drop.fill")
                 }
