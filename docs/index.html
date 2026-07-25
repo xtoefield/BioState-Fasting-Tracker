@@ -1,173 +1,273 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BioState: Fasting Tracker</title>
-    <style>
-        :root {
-            --primary-color: #007AFF;
-            --bg-color: #000000;
-            --text-color: #ffffff;
-            --secondary-text: #86868b;
-            --card-bg: #1c1c1e;
-        }
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: var(--bg-color);
-            color: var(--text-color);
-            text-align: center;
-        }
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 60px 20px;
-        }
-        .hero {
-            margin-bottom: 80px;
-        }
-        .app-icon {
-            width: 140px;
-            height: 140px;
-            border-radius: 32px;
-            box-shadow: 0 4px 20px rgba(0,122,255,0.3);
-            margin-bottom: 30px;
-            object-fit: cover;
-        }
-        h1 { 
-            font-size: 3.5rem; 
-            margin: 0 0 10px 0; 
-            font-weight: 700; 
-            letter-spacing: -0.02em;
-            background: linear-gradient(135deg, #fff 0%, #a1a1a6 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-        h2 { 
-            font-size: 1.5rem; 
-            color: var(--secondary-text); 
-            font-weight: 400; 
-            max-width: 600px; 
-            margin: 0 auto 40px auto; 
-            line-height: 1.4;
-        }
-        
-        .download-btn {
-            display: inline-block;
-            background-color: var(--primary-color);
-            color: #fff;
-            padding: 16px 32px;
-            border-radius: 40px;
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 1.1rem;
-            transition: all 0.2s ease;
-            box-shadow: 0 4px 15px rgba(0,122,255,0.4);
-        }
-        .download-btn:hover { 
-            transform: scale(1.05); 
-            box-shadow: 0 6px 20px rgba(0,122,255,0.6);
-        }
-        
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 25px;
-            margin: 60px 0;
-            text-align: left;
-        }
-        .feature-card {
-            background: var(--card-bg);
-            padding: 35px;
-            border-radius: 24px;
-            transition: transform 0.2s;
-            border: 1px solid #333;
-        }
-        .feature-card:hover {
-            transform: translateY(-5px);
-            border-color: #555;
-        }
-        .feature-icon { font-size: 2.5rem; margin-bottom: 20px; }
-        .feature-title { font-weight: 700; margin-bottom: 10px; font-size: 1.3rem; color: #fff; }
-        .feature-desc { color: var(--secondary-text); line-height: 1.6; font-size: 1rem; }
-
-        .highlight { color: var(--primary-color); }
-
-        footer {
-            margin-top: 100px;
-            padding-top: 40px;
-            border-top: 1px solid #333;
-            font-size: 0.9rem;
-            color: var(--secondary-text);
-        }
-        footer a { color: var(--primary-color); text-decoration: none; margin: 0 15px; }
-        footer a:hover { text-decoration: underline; }
-
-        @media (max-width: 600px) {
-            h1 { font-size: 2.5rem; }
-            .grid { grid-template-columns: 1fr; }
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BioState: Fasting Tracker — Ketosis, Autophagy & Metabolic Timeline</title>
+  <meta name="description" content="BioState is an iOS fasting tracker that shows your real-time metabolic stage — Ketosis, Autophagy, Deep Reset. Track water and dry fasts, hydration, and fasting history. Privacy-first, no accounts." />
+  <meta name="keywords" content="fasting tracker, intermittent fasting app, autophagy tracker, ketosis timer, dry fasting app, metabolic fasting, biological fasting, fasting history, hydration tracker, live activities fasting" />
+  <link rel="canonical" href="https://biostateapp.com/" />
+  <meta property="og:title" content="BioState: Know What's Happening Inside Your Body" />
+  <meta property="og:description" content="The only fasting app that tracks your biological stages in real time. Ketosis at 16h. Autophagy at 24h. See the science — not just the timer." />
+  <meta property="og:image" content="https://biostateapp.com/icon.png" />
+  <meta property="og:url" content="https://biostateapp.com" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="BioState: Fasting Tracker" />
+  <meta name="twitter:description" content="Track your fast. Visualize your biology. Ketosis, Autophagy, Deep Reset — in real time." />
+  <meta name="twitter:image" content="https://biostateapp.com/icon.png" />
+  <link rel="icon" href="icon.png" type="image/png" />
+  <style>
+    :root {
+      --black:#000000; --surface:#0a0a0a; --card:#111111; --border:#1e1e1e;
+      --blue:#007AFF; --blue-dim:#004999; --glow:rgba(0,122,255,0.18);
+      --white:#f5f5f7; --muted:#6e6e73; --green:#30d158; --orange:#ff9f0a;
+    }
+    *, *::before, *::after { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; }
+    body {
+      background:var(--black); color:var(--white);
+      font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",sans-serif;
+      line-height:1.6; -webkit-font-smoothing:antialiased;
+    }
+    img { display:block; max-width:100%; }
+    a { color:var(--blue); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .wrap { max-width:1100px; margin:0 auto; padding:0 24px; }
+    nav {
+      position:sticky; top:0; z-index:100;
+      background:rgba(0,0,0,0.75);
+      backdrop-filter:saturate(180%) blur(20px);
+      -webkit-backdrop-filter:saturate(180%) blur(20px);
+      border-bottom:1px solid var(--border); padding:14px 0;
+    }
+    nav .inner {
+      max-width:1100px; margin:0 auto; padding:0 24px;
+      display:flex; align-items:center; justify-content:space-between;
+    }
+    .nav-brand { display:flex; align-items:center; gap:10px; font-weight:700; font-size:1.1rem; color:var(--white); text-decoration:none; }
+    .nav-brand img { width:32px; height:32px; border-radius:8px; }
+    .nav-cta { background:var(--blue); color:#fff; padding:8px 20px; border-radius:20px; font-size:0.9rem; font-weight:600; transition:background 0.2s; }
+    .nav-cta:hover { background:var(--blue-dim); text-decoration:none; }
+    .hero { text-align:center; padding:100px 24px 80px; position:relative; overflow:hidden; }
+    .hero::before {
+      content:''; position:absolute; top:-200px; left:50%; transform:translateX(-50%);
+      width:600px; height:600px;
+      background:radial-gradient(circle,rgba(0,122,255,0.12) 0%,transparent 70%);
+      pointer-events:none;
+    }
+    .hero-eyebrow { display:inline-block; font-size:0.78rem; font-weight:600; letter-spacing:0.12em; text-transform:uppercase; color:var(--blue); background:rgba(0,122,255,0.1); padding:6px 14px; border-radius:20px; margin-bottom:28px; }
+    .hero h1 { font-size:clamp(2.4rem,6vw,4.2rem); font-weight:800; letter-spacing:-0.03em; line-height:1.1; margin-bottom:24px; background:linear-gradient(160deg,#ffffff 40%,#6e9eff 100%); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; }
+    .hero p { font-size:clamp(1rem,2.5vw,1.25rem); color:var(--muted); max-width:560px; margin:0 auto 40px; line-height:1.7; }
+    .hero-actions { display:flex; gap:14px; justify-content:center; flex-wrap:wrap; }
+    .btn-primary { display:inline-flex; align-items:center; gap:8px; background:var(--blue); color:#fff; padding:15px 32px; border-radius:14px; font-size:1.05rem; font-weight:700; box-shadow:0 0 40px rgba(0,122,255,0.35); transition:transform 0.2s,box-shadow 0.2s; }
+    .btn-primary:hover { transform:translateY(-2px); box-shadow:0 0 60px rgba(0,122,255,0.5); text-decoration:none; }
+    .btn-secondary { display:inline-flex; align-items:center; gap:8px; background:var(--card); color:var(--white); padding:15px 28px; border-radius:14px; font-size:1.05rem; font-weight:600; border:1px solid var(--border); transition:border-color 0.2s; }
+    .btn-secondary:hover { border-color:var(--blue); text-decoration:none; }
+    .stage-ticker { margin:60px auto 0; max-width:480px; background:var(--card); border:1px solid var(--border); border-radius:20px; padding:20px 24px; display:flex; align-items:center; gap:16px; }
+    .stage-dot { width:44px; height:44px; border-radius:50%; background:rgba(0,122,255,0.15); display:flex; align-items:center; justify-content:center; font-size:1.3rem; flex-shrink:0; animation:pulse 3s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { box-shadow:0 0 0 0 rgba(0,122,255,0.4); } 50% { box-shadow:0 0 0 10px rgba(0,122,255,0); } }
+    .stage-info { text-align:left; }
+    .stage-label { font-size:0.72rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--blue); font-weight:600; margin-bottom:2px; }
+    .stage-name { font-size:1.1rem; font-weight:700; }
+    .stage-desc { font-size:0.82rem; color:var(--muted); margin-top:2px; }
+    .stage-time { margin-left:auto; flex-shrink:0; font-size:1.5rem; font-weight:800; color:var(--blue); font-variant-numeric:tabular-nums; letter-spacing:-0.02em; }
+    .screenshots-section { padding:80px 0; }
+    .screenshots-section h2 { text-align:center; font-size:clamp(1.8rem,4vw,2.6rem); font-weight:800; letter-spacing:-0.02em; margin-bottom:12px; }
+    .section-sub { text-align:center; color:var(--muted); font-size:1.05rem; margin-bottom:56px; }
+    .phone-scroll { display:flex; gap:20px; overflow-x:auto; padding:20px 24px 32px; scroll-snap-type:x mandatory; -webkit-overflow-scrolling:touch; scrollbar-width:none; }
+    .phone-scroll::-webkit-scrollbar { display:none; }
+    .phone-frame { flex-shrink:0; width:220px; scroll-snap-align:start; border-radius:36px; overflow:hidden; border:1px solid var(--border); box-shadow:0 20px 60px rgba(0,0,0,0.6); transition:transform 0.3s; background:#111; }
+    .phone-frame:hover { transform:translateY(-8px); }
+    .phone-frame img { width:100%; display:block; }
+    .phone-caption { text-align:center; padding:10px 12px 14px; font-size:0.78rem; color:var(--muted); font-weight:500; }
+    .features-section { padding:80px 0; }
+    .features-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:20px; }
+    .feature-card { background:var(--card); border:1px solid var(--border); border-radius:20px; padding:32px; transition:border-color 0.2s,transform 0.2s; }
+    .feature-card:hover { border-color:rgba(0,122,255,0.4); transform:translateY(-3px); }
+    .feature-icon { font-size:2rem; margin-bottom:16px; width:52px; height:52px; background:rgba(0,122,255,0.08); border-radius:14px; display:flex; align-items:center; justify-content:center; }
+    .feature-card h3 { font-size:1.15rem; font-weight:700; margin-bottom:8px; }
+    .feature-card p { font-size:0.92rem; color:var(--muted); line-height:1.65; }
+    .feature-tag { display:inline-block; margin-top:12px; font-size:0.72rem; font-weight:700; padding:4px 10px; border-radius:8px; text-transform:uppercase; letter-spacing:0.06em; }
+    .tag-pro { background:rgba(0,122,255,0.12); color:var(--blue); }
+    .tag-free { background:rgba(48,209,88,0.12); color:var(--green); }
+    .stages-section { padding:80px 0; }
+    .stages-section h2 { font-size:clamp(1.8rem,4vw,2.6rem); font-weight:800; letter-spacing:-0.02em; margin-bottom:12px; }
+    .stages-list { display:flex; flex-direction:column; gap:2px; margin-top:40px; }
+    .stage-row { display:flex; align-items:flex-start; gap:20px; padding:24px; border-radius:16px; border:1px solid transparent; transition:background 0.2s,border-color 0.2s; }
+    .stage-row:hover { background:var(--card); border-color:var(--border); }
+    .stage-hour { flex-shrink:0; width:64px; font-size:0.75rem; font-weight:700; color:var(--blue); text-transform:uppercase; letter-spacing:0.06em; padding-top:3px; }
+    .stage-row-icon { font-size:1.6rem; flex-shrink:0; padding-top:1px; }
+    .stage-row h3 { font-size:1.05rem; font-weight:700; margin-bottom:4px; }
+    .stage-row p { font-size:0.88rem; color:var(--muted); line-height:1.6; }
+    .lockscreen-section { padding:80px 0; }
+    .lockscreen-inner { display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:center; }
+    .lockscreen-copy h2 { font-size:clamp(1.8rem,4vw,2.6rem); font-weight:800; letter-spacing:-0.02em; margin-bottom:16px; }
+    .lockscreen-copy p { color:var(--muted); line-height:1.7; margin-bottom:14px; font-size:1rem; }
+    .lockscreen-phones { display:flex; gap:16px; justify-content:center; }
+    .lockscreen-phones .phone-frame { width:160px; }
+    .privacy-strip { margin:0 0 80px; background:var(--card); border:1px solid var(--border); border-radius:20px; padding:36px 40px; display:flex; gap:48px; flex-wrap:wrap; align-items:center; justify-content:center; }
+    .privacy-item { text-align:center; }
+    .privacy-item .pi-icon { font-size:2rem; margin-bottom:8px; }
+    .privacy-item h4 { font-size:0.95rem; font-weight:700; margin-bottom:4px; }
+    .privacy-item p { font-size:0.82rem; color:var(--muted); max-width:160px; margin:0 auto; }
+    .final-cta { text-align:center; padding:80px 24px 100px; }
+    .final-cta h2 { font-size:clamp(2rem,5vw,3.2rem); font-weight:800; letter-spacing:-0.03em; margin-bottom:16px; background:linear-gradient(160deg,#ffffff 40%,#6e9eff 100%); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; }
+    .final-cta p { color:var(--muted); margin-bottom:36px; font-size:1.05rem; }
+    .app-store-badge img { height:52px; }
+    footer { border-top:1px solid var(--border); padding:40px 24px; text-align:center; }
+    .footer-inner { max-width:1100px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px; }
+    .footer-brand { display:flex; align-items:center; gap:8px; color:var(--white); font-weight:600; font-size:0.9rem; }
+    .footer-brand img { width:24px; height:24px; border-radius:6px; }
+    .footer-links { display:flex; gap:24px; }
+    .footer-links a { color:var(--muted); font-size:0.85rem; transition:color 0.2s; }
+    .footer-links a:hover { color:var(--white); text-decoration:none; }
+    .footer-copy { color:var(--muted); font-size:0.82rem; width:100%; text-align:center; margin-top:20px; }
+    @media (max-width:720px) {
+      .lockscreen-inner { grid-template-columns:1fr; }
+      .lockscreen-phones { order:-1; }
+      .lockscreen-phones .phone-frame { width:140px; }
+      .privacy-strip { flex-direction:column; gap:28px; padding:28px 24px; }
+      .footer-inner { flex-direction:column; align-items:center; }
+      .footer-links { flex-wrap:wrap; justify-content:center; }
+    }
+    @media (prefers-reduced-motion:reduce) { .stage-dot { animation:none; } * { transition:none !important; } }
+  </style>
 </head>
 <body>
 
-<div class="container">
-    <div class="hero">
-        <img src="icon.png" alt="BioState Icon" class="app-icon">
-        
-        <h1>BioState</h1>
-        <h2>Track your fasts, understand your biology, and document your journey.</h2>
+<nav>
+  <div class="inner">
+    <a href="/" class="nav-brand"><img src="icon.png" alt="BioState icon" />BioState</a>
+    <a href="https://apps.apple.com/app/id6757971507" class="nav-cta" target="_blank" rel="noopener">Download Free</a>
+  </div>
+</nav>
 
-        <a href="https://apps.apple.com/app/id6757971507" class="download-btn">Download on the App Store</a>
+<section class="hero">
+  <span class="hero-eyebrow">iOS Fasting Tracker</span>
+  <h1>Know What's Happening<br>Inside Your Body</h1>
+  <p>Most fasting apps just count time. BioState shows you the science — tracking every metabolic stage from Ketosis to Autophagy in real time.</p>
+  <div class="hero-actions">
+    <a href="https://apps.apple.com/app/id6757971507" class="btn-primary" target="_blank" rel="noopener">⬇ Download on App Store</a>
+    <a href="#features" class="btn-secondary">See Features</a>
+  </div>
+  <div class="stage-ticker">
+    <div class="stage-dot" id="stageDot">🔥</div>
+    <div class="stage-info">
+      <div class="stage-label">Current Stage</div>
+      <div class="stage-name" id="stageName">Ketosis</div>
+      <div class="stage-desc" id="stageDesc">Fat burning active. Mental clarity improving.</div>
     </div>
+    <div class="stage-time" id="stageTime">16:00:00</div>
+  </div>
+</section>
 
-    <div class="grid">
-        <div class="feature-card">
-            <div class="feature-icon">🧬</div>
-            <div class="feature-title">Metabolic Timeline</div>
-            <div class="feature-desc">Don't just track time. See exactly when your body enters <span class="highlight">Ketosis</span>, <span class="highlight">Autophagy</span>, and Deep Reset modes. Know what's happening inside.</div>
-        </div>
-        
-        <div class="feature-card">
-            <div class="feature-icon">📊</div>
-            <div class="feature-title">Smart History & Stats</div>
-            <div class="feature-desc">Visualize your progress with calculated <span class="highlight">Average Fast</span> times. Filter by date range to see how you performed this week, month, or year.</div>
-        </div>
+<section class="screenshots-section">
+  <div class="wrap">
+    <h2>Every fast. Fully tracked.</h2>
+    <p class="section-sub">From the first hour to deep reset — see exactly where you are.</p>
+  </div>
+  <div class="phone-scroll">
+    <div class="phone-frame"><img src="ss1.png" alt="BioState active water fast timer" loading="lazy" /><div class="phone-caption">Active Water Fast</div></div>
+    <div class="phone-frame"><img src="ss2.png" alt="Metabolic Timeline with Ketosis Active Now" loading="lazy" /><div class="phone-caption">Metabolic Timeline</div></div>
+    <div class="phone-frame"><img src="ss3.png" alt="Dry fast timer with orange ring" loading="lazy" /><div class="phone-caption">Dry Fast Mode</div></div>
+    <div class="phone-frame"><img src="ss4.png" alt="Fast Complete mood check-in sheet" loading="lazy" /><div class="phone-caption">Mood Check-In</div></div>
+    <div class="phone-frame"><img src="ss5.png" alt="Fasting history with average and filter" loading="lazy" /><div class="phone-caption">Fasting History</div></div>
+    <div class="phone-frame"><img src="ss6.png" alt="Lock screen Live Activity" loading="lazy" /><div class="phone-caption">Lock Screen Widget</div></div>
+  </div>
+</section>
 
-        <div class="feature-card">
-            <div class="feature-icon">📝</div>
-            <div class="feature-title">Document Your Journey</div>
-            <div class="feature-desc">Log your mood (🔥 Great, 😐 Okay, 😫 Hard) and add <span class="highlight">personal notes</span> to every fast. Learn what works best for your body.</div>
-        </div>
-
-        <div class="feature-card">
-            <div class="feature-icon">⏱️</div>
-            <div class="feature-title">Flexible & Forgiving</div>
-            <div class="feature-desc">Forgot to hit start? Use the <strong>Time Machine</strong> to retroactively edit your start time. Supports both Water and Dry fasting modes.</div>
-        </div>
-        
-        <div class="feature-card">
-            <div class="feature-icon">🏝️</div>
-            <div class="feature-title">Live Activities</div>
-            <div class="feature-desc">Check your fasting stage and remaining time directly from your <strong>Lock Screen</strong> and Dynamic Island. No need to unlock your phone.</div>
-        </div>
-
-        <div class="feature-card">
-            <div class="feature-icon">🔒</div>
-            <div class="feature-title">Privacy First</div>
-            <div class="feature-desc">Your health data is personal. BioState stores everything <strong>locally on your device</strong>. No accounts, no servers, no tracking.</div>
-        </div>
+<section class="features-section" id="features">
+  <div class="wrap">
+    <h2 style="font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;letter-spacing:-0.02em;margin-bottom:12px;">Built different.</h2>
+    <p class="section-sub">Everything the other apps skip.</p>
+    <div class="features-grid">
+      <div class="feature-card"><div class="feature-icon">🧬</div><h3>Metabolic Timeline</h3><p>See exactly when your body transitions through all 5 biological stages. The current stage glows — so you always know where you are.</p><span class="feature-tag tag-free">Free</span></div>
+      <div class="feature-card"><div class="feature-icon">⏱️</div><h3>Smart Timer + Time Machine</h3><p>Forgot to start? Edit your start time retroactively and your metabolic stage updates instantly. Supports Water and Dry fasting modes.</p><span class="feature-tag tag-free">Free</span></div>
+      <div class="feature-card"><div class="feature-icon">💧</div><h3>Hydration Tracker</h3><p>Log water intake during your fast with quick-add presets and a live daily progress ring. See how much you drank during each fast window.</p><span class="feature-tag tag-free">Free</span></div>
+      <div class="feature-card"><div class="feature-icon">🏝️</div><h3>Live Activities & Lock Screen</h3><p>Your fasting stage and elapsed time live on your Lock Screen and Dynamic Island — no need to unlock your phone.</p><span class="feature-tag tag-pro">Pro</span></div>
+      <div class="feature-card"><div class="feature-icon">📊</div><h3>Fasting & Hydration History</h3><p>Every fast saved with duration, mood, and notes. Hydration history shows daily averages and above/below goal tracking.</p><span class="feature-tag tag-pro">Pro</span></div>
+      <div class="feature-card"><div class="feature-icon">❓</div><h3>Built-In Fasting FAQ</h3><p>Science-based answers on every metabolic stage, mental clarity, safety, and best practices — searchable right inside the app.</p><span class="feature-tag tag-free">Free</span></div>
     </div>
+  </div>
+</section>
 
-    <footer>
-        <p>&copy; 2026 BioState. Built for your health.</p>
-        <br>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="mailto:support@biostateapp.com">Support</a>
-    </footer>
+<section class="stages-section">
+  <div class="wrap">
+    <h2>Your body by the hour.</h2>
+    <p class="section-sub" style="margin-bottom:0">BioState tracks all 5 biological stages in real time.</p>
+    <div class="stages-list">
+      <div class="stage-row"><div class="stage-hour">0–4h</div><div class="stage-row-icon">🍽️</div><div><h3>Anabolic State</h3><p>Digesting your last meal. Insulin elevated, energy stored. The clock starts now.</p></div></div>
+      <div class="stage-row"><div class="stage-hour">4–16h</div><div class="stage-row-icon">🔄</div><div><h3>Catabolic State</h3><p>Blood sugar falls. Your body shifts from storing energy to mobilizing it. Hunger peaks here — push through.</p></div></div>
+      <div class="stage-row"><div class="stage-hour">16–24h</div><div class="stage-row-icon">🔥</div><div><h3>Ketosis</h3><p>Fat burning activated. Your liver converts stored fat to ketones. Mental clarity, steady energy — this is the goal.</p></div></div>
+      <div class="stage-row"><div class="stage-hour">24–72h</div><div class="stage-row-icon">✨</div><div><h3>Autophagy</h3><p>Cellular cleanup begins. Damaged proteins recycled, inflammation reduced. The science behind fasting's anti-aging effect.</p></div></div>
+      <div class="stage-row"><div class="stage-hour">72h+</div><div class="stage-row-icon">🛡️</div><div><h3>Deep Reset</h3><p>Immune cell regeneration. Stem cell production increases. The most powerful — and most demanding — phase.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="lockscreen-section">
+  <div class="wrap">
+    <div class="lockscreen-inner">
+      <div class="lockscreen-copy">
+        <h2>Fast from your<br>Lock Screen.</h2>
+        <p>BioState Pro puts your current metabolic stage and elapsed time right on your Lock Screen and in the Dynamic Island — so you never have to open the app to check your progress.</p>
+        <p>Water fasts show in blue. Dry fasts in orange. The stage name updates automatically as you transition.</p>
+        <a href="https://apps.apple.com/app/id6757971507" class="btn-primary" style="display:inline-flex;margin-top:8px;" target="_blank" rel="noopener">Get BioState Pro</a>
+      </div>
+      <div class="lockscreen-phones">
+        <div class="phone-frame"><img src="ss7.png" alt="Lock screen Water Fast Ketosis" loading="lazy" /><div class="phone-caption">Water Fast</div></div>
+        <div class="phone-frame"><img src="ss8.png" alt="Lock screen Dry Fast Catabolic State" loading="lazy" /><div class="phone-caption">Dry Fast</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="privacy-strip">
+    <div class="privacy-item"><div class="pi-icon">🔒</div><h4>No Account Required</h4><p>Download and start fasting in seconds. No sign-up, no email.</p></div>
+    <div class="privacy-item"><div class="pi-icon">📱</div><h4>Local Storage Only</h4><p>Every fast and hydration log lives on your device. We never see it.</p></div>
+    <div class="privacy-item"><div class="pi-icon">🚫</div><h4>No Ads. Ever.</h4><p>BioState is funded by one optional Pro upgrade — not your attention.</p></div>
+    <div class="privacy-item"><div class="pi-icon">🌍</div><h4>English & Spanish</h4><p>Full Spanish localization, auto-detected from your device language.</p></div>
+  </div>
 </div>
 
+<section class="final-cta">
+  <h2>Start your first fast tonight.</h2>
+  <p>Free to download. No account. Your biology, finally visible.</p>
+  <a href="https://apps.apple.com/app/id6757971507" class="app-store-badge" target="_blank" rel="noopener" aria-label="Download BioState on the App Store">
+    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" />
+  </a>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand"><img src="icon.png" alt="BioState" />BioState</div>
+    <div class="footer-links">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="mailto:support@biostateapp.com">Support</a>
+      <a href="https://apps.apple.com/app/id6757971507" target="_blank" rel="noopener">App Store</a>
+    </div>
+  </div>
+  <p class="footer-copy">© 2026 BioState. Built in Austin, Texas. 🤘</p>
+</footer>
+
+<script>
+  const stages = [
+    { icon:'🍽️', name:'Anabolic State',  desc:'Digesting your last meal. Clock starts now.',       time:'00:00:00', color:'#ffffff' },
+    { icon:'🔄', name:'Catabolic State', desc:'Energy stores depleting. Hunger peaks here.',         time:'06:00:00', color:'#ffffff' },
+    { icon:'🔥', name:'Ketosis',         desc:'Fat burning active. Mental clarity improving.',       time:'16:00:00', color:'#007AFF' },
+    { icon:'✨', name:'Autophagy',       desc:'Cellular cleanup engaged. Anti-aging phase.',         time:'24:00:00', color:'#30d158' },
+    { icon:'🛡️', name:'Deep Reset',      desc:'Immune regeneration. The deepest fast.',              time:'72:00:00', color:'#ff9f0a' },
+  ];
+  let idx = 2;
+  const dot=document.getElementById('stageDot'), name=document.getElementById('stageName'), desc=document.getElementById('stageDesc'), time=document.getElementById('stageTime');
+  function updateStage() {
+    idx=(idx+1)%stages.length;
+    const s=stages[idx];
+    dot.textContent=s.icon; name.textContent=s.name; desc.textContent=s.desc; time.textContent=s.time; time.style.color=s.color;
+  }
+  setInterval(updateStage,3000);
+</script>
 </body>
 </html>
