@@ -43,10 +43,13 @@
     }
     nav .inner {
       max-width:1100px; margin:0 auto; padding:0 24px;
-      display:flex; align-items:center; justify-content:space-between;
+      display:flex; align-items:center; justify-content:space-between; gap:16px;
     }
     .nav-brand { display:flex; align-items:center; gap:10px; font-weight:700; font-size:1.1rem; color:var(--white); text-decoration:none; }
     .nav-brand img { width:32px; height:32px; border-radius:8px; }
+    .nav-links { display:flex; align-items:center; gap:24px; }
+    .nav-links a { color:var(--muted); font-size:0.9rem; font-weight:500; transition:color 0.2s; }
+    .nav-links a:hover { color:var(--white); text-decoration:none; }
     .nav-cta { background:var(--blue); color:#fff; padding:8px 20px; border-radius:20px; font-size:0.9rem; font-weight:600; transition:background 0.2s; }
     .nav-cta:hover { background:var(--blue-dim); text-decoration:none; }
     .hero { text-align:center; padding:100px 24px 80px; position:relative; overflow:hidden; }
@@ -115,7 +118,7 @@
     .final-cta h2 { font-size:clamp(2rem,5vw,3.2rem); font-weight:800; letter-spacing:-0.03em; margin-bottom:16px; background:linear-gradient(160deg,#ffffff 40%,#6e9eff 100%); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; }
     .final-cta p { color:var(--muted); margin-bottom:36px; font-size:1.05rem; }
     .app-store-badge img { height:52px; }
-    footer { border-top:1px solid var(--border); padding:40px 24px; text-align:center; }
+    footer { border-top:1px solid var(--border); padding:40px 24px; }
     .footer-inner { max-width:1100px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px; }
     .footer-brand { display:flex; align-items:center; gap:8px; color:var(--white); font-weight:600; font-size:0.9rem; }
     .footer-brand img { width:24px; height:24px; border-radius:6px; }
@@ -130,6 +133,7 @@
       .privacy-strip { flex-direction:column; gap:28px; padding:28px 24px; }
       .footer-inner { flex-direction:column; align-items:center; }
       .footer-links { flex-wrap:wrap; justify-content:center; }
+      .nav-links { display:none; }
     }
     @media (prefers-reduced-motion:reduce) { .stage-dot { animation:none; } * { transition:none !important; } }
   </style>
@@ -139,6 +143,7 @@
 <nav>
   <div class="inner">
     <a href="/" class="nav-brand"><img src="icon.png" alt="BioState icon" />BioState</a>
+    <div class="nav-links"><a href="/blog/">Blog</a></div>
     <a href="https://apps.apple.com/app/id6757971507" class="nav-cta" target="_blank" rel="noopener">Download Free</a>
   </div>
 </nav>
@@ -244,6 +249,7 @@
   <div class="footer-inner">
     <div class="footer-brand"><img src="icon.png" alt="BioState" />BioState</div>
     <div class="footer-links">
+      <a href="/blog/">Blog</a>
       <a href="privacy.html">Privacy Policy</a>
       <a href="mailto:support@biostateapp.com">Support</a>
       <a href="https://apps.apple.com/app/id6757971507" target="_blank" rel="noopener">App Store</a>

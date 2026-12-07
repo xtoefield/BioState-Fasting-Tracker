@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fasting Science Blog — BioState</title>
+  <meta name="description" content="Evidence-based guides on intermittent fasting, autophagy, ketosis, and metabolic health. Learn the science behind every stage of your fast." />
+  <link rel="canonical" href="https://biostateapp.com/blog/" />
+  <meta property="og:title" content="Fasting Science Blog — BioState" />
+  <meta property="og:description" content="Evidence-based guides on fasting biology — autophagy, ketosis, metabolic stages, and more." />
+  <meta property="og:image" content="https://biostateapp.com/icon.png" />
+  <meta property="og:url" content="https://biostateapp.com/blog/" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="../icon.png" type="image/png" />
+  <style>
+    :root { --black:#000000; --card:#111111; --border:#1e1e1e; --blue:#007AFF; --blue-dim:#004999; --white:#f5f5f7; --muted:#6e6e73; --teal:#5ac8fa; }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{background:var(--black);color:var(--white);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+    a{color:var(--blue);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+    nav{position:sticky;top:0;z-index:100;background:rgba(0,0,0,0.75);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--border);padding:14px 0}
+    nav .inner{max-width:1100px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .nav-brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.1rem;color:var(--white);text-decoration:none}
+    .nav-brand img{width:32px;height:32px;border-radius:8px}
+    .nav-links{display:flex;align-items:center;gap:24px}
+    .nav-links a{color:var(--muted);font-size:0.9rem;font-weight:500;transition:color 0.2s}
+    .nav-links a:hover,.nav-links a.active{color:var(--white);text-decoration:none}
+    .nav-cta{background:var(--blue);color:#fff;padding:8px 20px;border-radius:20px;font-size:0.9rem;font-weight:600;transition:background 0.2s}
+    .nav-cta:hover{background:var(--blue-dim);text-decoration:none}
+
+    .blog-hero{padding:80px 24px 60px;text-align:center;position:relative;overflow:hidden}
+    .blog-hero::before{content:'';position:absolute;top:-200px;left:50%;transform:translateX(-50%);width:600px;height:600px;background:radial-gradient(circle,rgba(90,200,250,0.07) 0%,transparent 70%);pointer-events:none}
+    .hero-eyebrow{display:inline-block;font-size:0.78rem;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:var(--teal);background:rgba(90,200,250,0.1);padding:6px 14px;border-radius:20px;margin-bottom:24px}
+    .blog-hero h1{font-size:clamp(2rem,5vw,3.4rem);font-weight:900;letter-spacing:-0.03em;line-height:1.1;margin-bottom:16px}
+    .blog-hero p{font-size:1.05rem;color:var(--muted);max-width:520px;margin:0 auto}
+
+    .posts-section{padding:20px 0 100px}
+
+    .featured-card{background:var(--card);border:1px solid rgba(90,200,250,0.22);border-radius:24px;padding:40px;margin-bottom:48px;display:flex;flex-direction:column;gap:16px;text-decoration:none;color:inherit;transition:border-color 0.2s,transform 0.2s;position:relative;overflow:hidden}
+    .featured-card::before{content:'';position:absolute;top:-80px;right:-80px;width:300px;height:300px;background:radial-gradient(circle,rgba(90,200,250,0.06) 0%,transparent 70%);pointer-events:none}
+    .featured-card:hover{border-color:rgba(90,200,250,0.5);transform:translateY(-3px);text-decoration:none}
+    .featured-label{display:inline-flex;align-items:center;gap:6px;font-size:0.72rem;font-weight:700;padding:4px 10px;border-radius:8px;text-transform:uppercase;letter-spacing:0.06em;background:rgba(90,200,250,0.1);color:var(--teal);width:fit-content}
+    .featured-card h2{font-size:1.6rem;font-weight:900;line-height:1.25;letter-spacing:-0.02em;max-width:600px}
+    .featured-card .excerpt{font-size:1rem;color:var(--muted);line-height:1.7;max-width:620px}
+    .featured-meta{font-size:0.8rem;color:var(--muted);display:flex;gap:12px;align-items:center}
+    .featured-read{font-size:0.95rem;font-weight:700;color:var(--teal);margin-top:4px}
+
+    .cta-strip{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:40px;text-align:center}
+    .cta-strip h3{font-size:1.4rem;font-weight:800;margin-bottom:8px}
+    .cta-strip p{color:var(--muted);margin-bottom:24px;font-size:0.95rem}
+    .btn-primary{display:inline-flex;align-items:center;gap:8px;background:var(--blue);color:#fff;padding:14px 28px;border-radius:14px;font-size:1rem;font-weight:700;box-shadow:0 0 40px rgba(0,122,255,0.3);transition:transform 0.2s,box-shadow 0.2s;text-decoration:none}
+    .btn-primary:hover{transform:translateY(-2px);box-shadow:0 0 60px rgba(0,122,255,0.5);text-decoration:none}
+
+    footer{border-top:1px solid var(--border);padding:40px 24px}
+    .footer-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px}
+    .footer-brand{display:flex;align-items:center;gap:8px;color:var(--white);font-weight:600;font-size:0.9rem}
+    .footer-brand img{width:24px;height:24px;border-radius:6px}
+    .footer-links{display:flex;gap:24px}
+    .footer-links a{color:var(--muted);font-size:0.85rem;transition:color 0.2s}
+    .footer-links a:hover{color:var(--white);text-decoration:none}
+    .footer-copy{color:var(--muted);font-size:0.82rem;width:100%;text-align:center;margin-top:20px}
+    @media(max-width:640px){.footer-inner{flex-direction:column;align-items:center}.nav-links{display:none}.featured-card{padding:24px}.featured-card h2{font-size:1.3rem}}
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="inner">
+    <a href="/" class="nav-brand"><img src="../icon.png" alt="BioState icon" />BioState</a>
+    <div class="nav-links"><a href="/blog/" class="active">Blog</a></div>
+    <a href="https://apps.apple.com/app/id6757971507" class="nav-cta" target="_blank" rel="noopener">Download Free</a>
+  </div>
+</nav>
+
+<section class="blog-hero">
+  <span class="hero-eyebrow">Fasting Science</span>
+  <h1>Know your biology.<br>Fast smarter.</h1>
+  <p>Evidence-based guides on what actually happens inside your body during a fast — written in plain English.</p>
+</section>
+
+<section class="posts-section">
+  <div class="wrap">
+
+    <a href="/blog/what-is-fasting.html" class="featured-card">
+      <span class="featured-label">&#128218; Start Here &middot; Fasting Basics</span>
+      <h2>What Is Fasting? The Science, the Myths, and What Actually Happens</h2>
+      <p class="excerpt">What fasting actually is (and isn't), what your body does every hour you don't eat, and the four biggest myths — debunked with the actual science. The right place to start.</p>
+      <div class="featured-meta">
+        <span>December 2026</span>
+        <span>&middot;</span>
+        <span>9 min read</span>
+      </div>
+      <span class="featured-read">Read article &rarr;</span>
+    </a>
+
+    <div class="cta-strip">
+      <h3>Track every stage in real time.</h3>
+      <p>BioState shows you exactly which metabolic state your body is in — Ketosis, Autophagy, Deep Reset — updated live as you fast.</p>
+      <a href="https://apps.apple.com/app/id6757971507" class="btn-primary" target="_blank" rel="noopener">&#8595; Download BioState Free</a>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand"><img src="../icon.png" alt="BioState" />BioState</div>
+    <div class="footer-links"><a href="/">Home</a><a href="/blog/">Blog</a><a href="/privacy.html">Privacy Policy</a><a href="mailto:support@biostateapp.com">Support</a></div>
+  </div>
+  <p class="footer-copy">&copy; 2026 BioState. Built in Austin, Texas. 🤘</p>
+</footer>
+
+</body>
+</html>
