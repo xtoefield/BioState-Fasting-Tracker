@@ -28,6 +28,8 @@
     .nav-links{display:flex;align-items:center;gap:24px}
     .nav-links a{color:var(--muted);font-size:0.9rem;font-weight:500;transition:color 0.2s}
     .nav-links a:hover,.nav-links a.active{color:var(--white);text-decoration:none}
+    .nav-links a.nav-blog{font-weight:700;background:rgba(90,200,250,0.1);border:1px solid rgba(90,200,250,0.3);padding:6px 14px;border-radius:20px;color:var(--teal)}
+    .nav-links a.nav-blog:hover{background:rgba(90,200,250,0.2);border-color:rgba(90,200,250,0.6);text-decoration:none}
     .nav-cta{background:var(--blue);color:#fff;padding:8px 20px;border-radius:20px;font-size:0.9rem;font-weight:600;transition:background 0.2s}
     .nav-cta:hover{background:var(--blue-dim);text-decoration:none}
 
@@ -98,7 +100,7 @@
 <nav>
   <div class="inner">
     <a href="/" class="nav-brand"><img src="../icon.png" alt="BioState icon" />BioState</a>
-    <div class="nav-links"><a href="/blog/" class="active">Blog</a></div>
+    <div class="nav-links"><a href="/blog/" class="active nav-blog">Blog</a></div>
     <a href="https://apps.apple.com/app/id6757971507" class="nav-cta" target="_blank" rel="noopener">Download Free</a>
   </div>
 </nav>
